@@ -1,0 +1,58 @@
+<?php require_once 'db.php'; ?>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบขออนุญาตออกนอกสถานศึกษาออนไลน์ (ปวช. / ปวส.)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">วิทยาลัยอาชีวศึกษา | ระบบขออนุญาตออกนอกสถานศึกษา</div>
+        <div class="nav-links">
+            <a href="index.php">หน้าหลัก</a>
+            <a href="login.php" class="btn-login">เข้าสู่ระบบ</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>ระบบขออนุญาตออกนอกสถานศึกษาออนไลน์</h1>
+        <p>สำหรับนักเรียนระดับชั้นประกาศนียบัตรวิชาชีพ (ปวช.) และประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.)<br>สะดวก รวดเร็ว ตรวจสอบสถานะการอนุมัติได้แบบเรียลไทม์</p>
+        <a href="login.php" class="btn btn-primary">เข้าสู่ระบบเพื่อยื่นคำร้อง / อนุมัติคำร้อง</a>
+    </section>
+
+    <section class="workflow-container">
+        <h2 class="workflow-title">ลำดับขั้นตอนการพิจารณาอนุมัติ (5 ขั้นตอน)</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>นักเรียน / นักศึกษา</h3>
+                <p>กรอกข้อมูลสถานที่ เหตุผล วัน-เวลาที่ขอออกนอกสถานศึกษาผ่านระบบ</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>ครูผู้สอน</h3>
+                <p>ตรวจสอบการเข้าเรียนในคาบเรียนและพิจารณาอนุญาตเบื้องต้น</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>ครูที่ปรึกษา</h3>
+                <p>รับทราบเหตุผลและตรวจสอบความเหมาะสมของนักเรียนในปกครอง</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <h3>งานฝ่ายปกครอง</h3>
+                <p>ตรวจสอบระเบียบวินัยและบันทึกประวัติการขออนุญาต</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">5</div>
+                <h3>รอง ผอ.ฝ่ายกิจการฯ</h3>
+                <p>ลงนามอนุมัติขั้นสุดท้าย เพื่อออกบัตรผ่านออกนอกสถานศึกษา</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
